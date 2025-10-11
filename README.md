@@ -1,12 +1,11 @@
-# Hideme 
+# DeclassifAI 
 [![Build Status](https://img.shields.io/badge/Status-In%20Testing-blue)]()
 [![Build Status](https://img.shields.io/badge/Status-%20Refactoring-yellow)]()
 [![Test Coverage](https://img.shields.io/badge/Coverage--%25-brightgreen)]()
 [![React Version](https://img.shields.io/badge/React-19%2B-blue)]()
 [![Vite Version](https://img.shields.io/badge/Vite-6.1.1%2B-blue)]()
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/yasinhessnawi1/Hideme)
 
-**Welcome to the Hideme project!** This document aims to provide a deep dive into the project's architecture, logic, and the thought processes behind its construction. Whether you're looking to contribute, understand the system, or simply curious, this guide should offer valuable insights.
+**Welcome to the DeclassifAI project!** This document aims to provide a deep dive into the project's architecture, logic, and the thought processes behind its construction. Whether you're looking to contribute, understand the system, or simply curious, this guide should offer valuable insights.
 
 ## Table of Contents
 
@@ -22,7 +21,7 @@
 
 ## Project Overview
 
-Hideme is a web-based application designed primarily for interacting with PDF documents, focusing on features like viewing, searching, entity detection, and redaction. The goal was to build a robust, performant, and user-friendly tool that leverages modern web technologies to handle potentially complex PDF processing tasks directly in the browser where possible, while interfacing with a backend for more intensive operations.
+DeclassifAI is a web-based application designed primarily for interacting with PDF documents, focusing on features like viewing, searching, entity detection, and redaction. The goal was to build a robust, performant, and user-friendly tool that leverages modern web technologies to handle potentially complex PDF processing tasks directly in the browser where possible, while interfacing with a backend for more intensive operations.
 
 The application is built as a Single Page Application (SPA) using React and TypeScript, ensuring type safety and component-based architecture. It utilizes libraries like `react-pdf` for core PDF rendering and manipulation, alongside a custom-built system of contexts, hooks, services, and managers to handle state, logic, and API interactions.
 
@@ -125,7 +124,7 @@ src/
 
 1.  **Prerequisites**: Node.js (check `package.json` for specific version, likely >= 18) and npm.
 2.  **Clone Repository**: `git clone <repository-url>`
-3.  **Navigate to Project**: `cd Hideme`
+3.  **Navigate to Project**: `cd DeclassifAI`
 4.  **Install Dependencies**: `npm install`
 5.  **Environment Variables**: Create a `.env` file in the project root if required (check for `.env.example` or code references like `import.meta.env`). Configure backend API URL if necessary.
     ```env
@@ -159,7 +158,7 @@ This will create a `dist` directory with optimized static assets ready for deplo
 
 ## Algorithmic Flows and Interactions
 
-This section delves into the core logic and data flow within the Hideme application, explaining how different components interact to deliver the user experience.
+This section delves into the core logic and data flow within the DeclassifAI application, explaining how different components interact to deliver the user experience.
 
 ### Application Initialization and Bootstrapping
 
@@ -229,7 +228,7 @@ This combination allows for a structured approach to managing application state 
 
 ## Flow Diagrams
 
-These diagrams illustrate key workflows within the Hideme application.
+These diagrams illustrate key workflows within the DeclassifAI application.
 
 ### 1. Authentication Flow (Login)
 
@@ -320,7 +319,7 @@ sequenceDiagram
 
 ## Scenarios and Use Cases
 
-This section outlines various scenarios and use cases for the Hideme application, detailing typical user interactions and potential edge cases.
+This section outlines various scenarios and use cases for the DeclassifAI application, detailing typical user interactions and potential edge cases.
 
 ### User Authentication
 
